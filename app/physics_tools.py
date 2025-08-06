@@ -1,6 +1,5 @@
 from pydantic import BaseModel, Field
-from typing import Optional
-from langchain_core.tools import Tool, StructuredTool
+from langchain_core.tools import StructuredTool
 
 
 # Define the args schema for the tools
