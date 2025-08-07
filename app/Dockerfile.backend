@@ -1,0 +1,20 @@
+# Choose a base image from Python 3.12
+FROM python:3.12-slim
+
+# Set the working directory in the container
+WORKDIR /app
+
+# Copy the project files to the container
+COPY . /app
+
+# Set dependencies
+ RUN pip install --no-cache-dir -r requirements.txt
+
+# Set environment variables
+ ENV PYTHONUNBUFFERED=1
+
+# Opening the port
+EXPOSE 8000
+
+# Startup command (change for your server)
+CMD ["python", "-m", "uvicorn", "main:app", "--reload", "--host", "0.0.0.0", "--port", "8000"]

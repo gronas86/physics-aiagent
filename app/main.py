@@ -1,7 +1,7 @@
 import logging
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
-from app.openai_agent import create_agent_executor
+from openai_agent import create_agent_executor
 
 # Initialize FastAPI app
 app = FastAPI()

@@ -17,7 +17,7 @@ class Settings(BaseSettings):
 
     class Config:
         # File where environment variables are stored
-        env_file = ".env"
+        env_file = "../.env"
         env_file_encoding = "utf-8"
 
 # Create a single settings object that we import throughout the project

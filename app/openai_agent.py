@@ -3,8 +3,8 @@ from langchain_openai import ChatOpenAI
 from langchain_community.chat_message_histories import ChatMessageHistory
 from langchain_core.runnables.history import RunnableWithMessageHistory
 from langchain.agents import OpenAIFunctionsAgent, AgentExecutor
-from app.settings import settings
-from app.physics_tools import (
+from settings import settings
+from physics_tools import (
     tool_calculate_work,
     tool_calculate_power,
     tool_calculate_force,
