@@ -4,6 +4,7 @@ import streamlit as st
 import requests
 
 
+
 load_dotenv()
 
 # 1. Ініціалізація історії чату
@@ -79,7 +80,11 @@ st.markdown("""
 user_input = st.chat_input("✍️ Напиши щось про фізику...", key='user_input')
 
 # 5. Обробка відповіді
-api_url = os.getenv("API_URL")
+api_host = os.getenv("FASTAPI_HOST")
+backend_port = os.getenv("FASTAPI_PORT", '8000')
+steramlit_port = os.getenv("STREAMLIT_PORT", '8503')
+api_url = f"http://{api_host}:{backend_port}/"
+
 
 
 if user_input:
