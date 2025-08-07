@@ -3,6 +3,5 @@ venv/
 .qodo/
 .idea/
 .Ds_Store/
-.env
 app/.dockerignore
 ui/.dockerignore

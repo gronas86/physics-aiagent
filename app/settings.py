@@ -7,13 +7,14 @@ load_dotenv()
 class Settings(BaseSettings):
     # Key for OpenAI API (should be specified in .env)
     openai_api_key: str
+   # api_host: str
 
     # Setup host and port for FastAPI
-    fastapi_host: str = "0.0.0.0"
-    fastapi_port: int = 8000
+    fastapi_host: str
+    fastapi_port: int
 
     # Port for Streamlit UI
-    streamlit_port: int = 8503
+    streamlit_port: int
 
     class Config:
         # File where environment variables are stored

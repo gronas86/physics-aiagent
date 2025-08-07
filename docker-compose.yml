@@ -6,7 +6,7 @@ services:
       context: ./app
       dockerfile: Dockerfile.backend
     ports:
-      - "8000:8000"
+      - "${FASTAPI_PORT}:${FASTAPI_PORT}"
     env_file:
       - .env
     restart: always
@@ -16,11 +16,11 @@ services:
       context: ./ui
       dockerfile: Dockerfile.ui
     ports:
-      - "8503:8503"
+      - "${STREAMLIT_PORT}:${STREAMLIT_PORT}"
+    env_file:
+      - .env
     volumes:
       - ./ui:/app
-    environment:
-      - API_URL=http://app:8000
     depends_on:
       - app
     restart: always
